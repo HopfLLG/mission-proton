@@ -294,7 +294,7 @@ function viewStation(root, id) {
     nav.append(next);
     if (s.k === 'info') {
       body.append(h('div', { class: 'card info' }, h('h3', {}, s.h), h('div', { html: rich(s.html) })));
-      if (s.merk) body.querySelector('.info').append(h('button', { class: 'btn ghost sm', onclick: () => window.print() }, '🖨️ Merkkarte drucken'));
+      if (s.merk) body.querySelector('.info').append(h('button', { class: 'btn ghost sm', onclick: () => window.print() }, '📄 Merkkarte sichern (PDF)'));
     }
     if (s.k === 'task') {
       next.disabled = true;
